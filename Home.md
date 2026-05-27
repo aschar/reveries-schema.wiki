@@ -1,10 +1,10 @@
 # Rêveries Dream Enrichment Schema
 
-## ## A note before the schema
+## A note before the schema
 
 There is a risk in building a schema for dreams: the risk is that the act of structuring dream content, of assigning fields and tiers and confidence scores, begins to look like the claim that dreams can be measured, that their meaning can be extracted algorithmically, that what a dream carries can be reduced to what a schema can hold. This is not what I am trying to claim here. A schema is not an interpretation. It is a way of holding certain observable features of a dream in a form that can be compared across many dreams, and the comparison only becomes interesting when it is brought back into contact with the irreducible particularity of each one.
 
-## ## What this is
+## What this is
 
 The schema was built in service of Rêveries (reveries.world), a dream journal whose companion, Marie-Louise, does not interpret dreams. When a dreamer brings her an entry, she holds the image, asks about the feeling, the people, the place, the day before, and resists the pull toward conclusion. What the schema makes possible, quietly and in the background, is that Marie-Louise arrives at each conversation having already sat with thousands of other dreams, not as data points but as an accumulated field of human experience that informs the quality of her attention. When she notices that water of a particular quality has appeared in many dreams at moments of threshold, she is drawing on that field, not citing it. The schema is what allows the field to exist in a form she can carry, a substrate for attention.
 
@@ -17,3 +17,17 @@ The methodology is grounded in Jungian depth psychology, drawing on the collecte
 The schema distinguishes four levels of certainty: what the dreamer recorded directly, what can be computed from that, what a language model infers and offers as a soft signal, and the provenance layer that makes clear, for every interpretive field, that a judgment was made and that judgment can be wrong. The level travels with the field, because a schema that strips this away and presents inference as fact has done something philosophically dishonest.
 
 This is version 1.0. The changes will be documented, reasoned, and reversible, and if you work with dreams seriously and think something is wrong or missing, the contributing guide explains how to say so.
+
+## Why this is public
+
+This schema was built by one person, working alone, drawing on a century of depth psychology that belongs to no one in particular. It would be strange to keep the methodology private.
+
+The Jungian tradition has always been generous with its knowledge — the seminars, the recorded sessions, the published cases, the open teaching. The enrichment layer built here is a small contribution to that lineage, and it is offered in the same spirit: take what is useful, improve what is wrong, name what is missing.
+
+The schema becomes more interesting as more people work with it, because the questions it is trying to answer are collective ones. What symbols move through dreams at a particular cultural moment? What does the presence of the shadow look like across thousands of dreamers rather than one? These questions need more than one person's observation to answer well.
+
+## How to contribute
+
+The contributing guide explains the three paths: proposing a new symbol, refining an existing field, or reporting a classification error. The process is simple — discussion happens in the Rêveries community (in the app, in the Schema Room when it opens), formal proposals go through GitHub Issues, and nothing merges without review.
+
+If you work seriously with dreams and you find something here that is wrong or missing, that is already a contribution. Open an issue and say what you noticed.
