@@ -3,7 +3,7 @@ The 16 slugs used for atlas classification and Symbol Card resolution in the Rê
 
 A slug is not an interpretation. When a dream is classified as `water`, it means water of some kind is the dominant image and the associated Jungian register is relevant background. What the water means for this dreamer, in this dream, at this moment, is not determined by the slug. That is Marie-Louise's work, and it cannot be automated.
 
-## The vocabulary
+## Vocabulary
 
 **water**
 The unconscious as it presents itself most directly: the maternal waters, the depths beneath the surface of waking life, the medium through which transformation occurs. Water dreams cluster around threshold moments, before a significant change, during a period of dissolution, at the edge of something not yet named. In the corpus, water appears more frequently than any other element, which is itself worth sitting with.
