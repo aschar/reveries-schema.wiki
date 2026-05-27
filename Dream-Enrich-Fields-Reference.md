@@ -1,8 +1,6 @@
 # Field Reference
 
-77 fields across four confidence tiers. The tier is not a label; it travels with the field and must be present wherever the field is displayed or exported. A Tier 3 field presented without its tier has been made to look more certain than it is.
-
-The fields are organised by tier, not by topic. The most important thing to know about any field is not what it measures but how much to trust it.
+77 fields across four confidence tiers. The tier is not a label; it travels with the field and must be present wherever the field is displayed or exported. The most important thing to know about any field is not what it measures but how much to trust it.
 
 ---
 
