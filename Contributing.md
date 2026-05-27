@@ -1,4 +1,3 @@
-# Contributing
 
 This is a small methodology, built by one person, offered publicly because the questions it tries to answer are bigger than any single project. Contributions are welcome in that spirit: serious, unhurried, grounded in actual experience with dreams.
 
