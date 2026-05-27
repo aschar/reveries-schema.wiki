@@ -1,4 +1,3 @@
-# Symbol vocabulary
 
 The 16 slugs used for atlas classification and Symbol Card resolution in the Rêveries app. Each slug maps a class of dream image to a Jungian register: not a fixed meaning, but a field of amplification that the image is likely to be working within.
 
