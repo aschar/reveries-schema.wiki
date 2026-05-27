@@ -18,7 +18,7 @@ Directly recorded by the dreamer or derived without inference. These fields are 
 | `emotional_tone` | text | The dreamer's self-reported emotional tone |
 | `vividness_self` | integer | The dreamer's own vividness rating, 1 to 5 |
 | `is_recurring` | boolean | Whether the dreamer identifies this as a recurring dream |
-| `tags_user` | text[] | Tags the dreamer applied manually |
+| `tags_user` | text[] | Tags the dreamer applied manually | Currently inactive on the app |
 | `dreamer_reflection` | text | The dreamer's own reflection, written before or after |
 | `location_self` | text | Where the dreamer was when they recorded the dream |
 | `primary_setting_type` | text | The setting type as the dreamer described it |
