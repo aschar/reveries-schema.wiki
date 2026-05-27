@@ -22,7 +22,7 @@ This is version 1.0. The changes will be documented, reasoned, and reversible, a
 
 This schema was built by one person, working alone, drawing on a century of depth psychology that belongs to no one in particular. It would be strange to keep the methodology private.
 
-The Jungian tradition has always been generous with its knowledge — the seminars, the recorded sessions, the published cases, the open teaching. The enrichment layer built here is a small contribution to that lineage, and it is offered in the same spirit: take what is useful, improve what is wrong, name what is missing.
+The Jungian tradition has always been generous with its knowledge: the seminars, the recorded sessions, the published cases, the open teaching. The enrichment layer built here is a small contribution to that lineage, and it is offered in the same spirit: take what is useful, improve what is wrong, name what is missing.
 
 The schema becomes more interesting as more people work with it, because the questions it is trying to answer are collective ones. What symbols move through dreams at a particular cultural moment? What does the presence of the shadow look like across thousands of dreamers rather than one? These questions need more than one person's observation to answer well.
 
