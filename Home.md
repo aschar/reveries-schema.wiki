@@ -28,6 +28,6 @@ The schema becomes more interesting as more people work with it, because the que
 
 ## How to contribute
 
-The contributing guide explains the three paths: proposing a new symbol, refining an existing field, or reporting a classification error. The process is simple: discussion happens in the Rêveries community (in the app, in the Schema Room when it opens), formal proposals go through GitHub Issues, and nothing merges without review.
+The contributing guide explains the three paths: proposing a new symbol, refining an existing field, or reporting a classification error. The process is simple: discussion happens {somewhere? :) }, formal proposals go through GitHub Issues, and nothing merges without review.
 
 If you work seriously with dreams and you find something here that is wrong or missing, that is already a contribution. Open an issue and say what you noticed.
